@@ -18,7 +18,12 @@
     "relax": "Relax",
     "journal": "Journal",
     "methods": "Methods",
-    "coaching": "Coaching"
+    "coaching": "Coaching",
+    "prepareT60": "T-60 Minutes",
+    "prepareT24": "T-24 Hours & Night Before",
+    "prepareOpening": "Opening & Structure Anchor",
+    "prepareTilt": "Tilt & Blunder Reset",
+    "preparePostRound": "Post-Round Decompression"
   },
   "breadcrumbs": {
     "home": "Home"
@@ -102,7 +107,10 @@
     "completeKicker": "Routine complete",
     "completeTitle": "Ready to play.",
     "completeText": "Close the laptop, take one last slow breath, and head to the board.",
-    "again": "Run again"
+    "again": "Run again",
+    "routineLabel": "Routine",
+    "routineCore": "T-60 Core (15 min)",
+    "routineFull": "T-60 Full — cross-cultural cues (17 min)"
   },
   "routines": {
     "tMinus60": {
@@ -143,6 +151,59 @@
           "label": "Visualise first moves",
           "detail": "Picture your opening. Calm, confident, no analysis.",
           "durationSec": 180
+        }
+      ]
+    },
+    "tMinus60Full": {
+      "name": "T-60 minutes — Full",
+      "steps": [
+        {
+          "id": "1",
+          "label": "Detachment & result letting go",
+          "detail": "Inspired by Aparigraha and Karma Yoga: release attachment to rating, standings, and previous rounds. Commit to Ahimsa — mistakes are board problems, not personal failures.",
+          "durationSec": 90
+        },
+        {
+          "id": "2",
+          "label": "Breathing 4-6",
+          "detail": "Inhale 4, exhale 6. Six cycles. Slow nasal breathing to lower pre-game cortisol.",
+          "durationSec": 120
+        },
+        {
+          "id": "3",
+          "label": "Physical readiness primer",
+          "detail": "Brisk walking, posture opening, light aerobic movement to boost cerebral blood flow — Soviet school.",
+          "durationSec": 240
+        },
+        {
+          "id": "4",
+          "label": "Hydrate & snack",
+          "detail": "Drink water. Small snack if you are hungry.",
+          "durationSec": 60
+        },
+        {
+          "id": "5",
+          "label": "Pattern-to-plan bridge",
+          "detail": "Chinese positional discipline: name 2–3 key pawn breaks and the squares/pieces that define harmony in your opening.",
+          "durationSec": 120
+        },
+        {
+          "id": "6",
+          "label": "Light tactical warm-up",
+          "detail": "3–5 easy puzzles. Success rate matters, volume does not.",
+          "durationSec": 240
+        },
+        {
+          "id": "7",
+          "label": "First-move & clock discipline cue",
+          "detail": "Slow down on critical early transitions rather than blitzing memorized moves. Scan checks, captures, threats before pressing the clock.",
+          "durationSec": 60
+        },
+        {
+          "id": "8",
+          "label": "Visualise first moves",
+          "detail": "Picture your opening. Calm, confident, no analysis.",
+          "durationSec": 120
         }
       ]
     }
@@ -336,6 +397,189 @@
       }
     ],
     "footnote": "Quotes are widely cited in chess literature and public interviews; methods are summarized from public interviews and sports-science practice.",
-    "cta": "Start T-60 routine"
+    "cta": "Start T-60 routine",
+    "traditionsKicker": "Cross-cultural traditions",
+    "traditionsTitle": "How different chess cultures prepare",
+    "traditionsLead": "Indian breath and non-attachment, Soviet regime and physical base, Chinese structure and harmony, modern GM sensory boundaries — use the dropdown to compare."
+  },
+  "prepareModules": {
+    "t24": {
+      "breadcrumb": "T-24 Hours",
+      "kicker": "Rest & study cut-off",
+      "title": "T-24 Hours & Night Before",
+      "lead": "Protect working memory and remove morning friction. The night before is for rest and logistics, not cramming.",
+      "sections": [
+        {
+          "title": "Hard study cut-off",
+          "items": [
+            "Stop heavy opening memorization and engine analysis 2–3 hours before sleep to protect working memory.",
+            "If you must review, keep it to light model games or structure notes for 10–15 minutes."
+          ]
+        },
+        {
+          "title": "Logistics & gear check",
+          "items": [
+            "Prepare tournament essentials: water, light brain-friendly snacks, pen, comfortable layers.",
+            "Check travel time, board location, pairings, and clock settings the night before.",
+            "Eliminate morning friction so the body and mind can stay calm."
+          ]
+        },
+        {
+          "title": "Sleep protection",
+          "items": [
+            "Prioritize consistent sleep timing over late-night preparation.",
+            "Dim screens 60 minutes before bed. Keep the room cool and dark.",
+            "A tired brain calculates less and tilts faster — sleep is part of opening preparation."
+          ]
+        }
+      ],
+      "note": "Rest is preparation. A fresh mind with three clear ideas beats a tired mind with thirty memorized lines.",
+      "ctaLabel": "Open T-60 routine",
+      "ctaHref": "/prepare"
+    },
+    "opening": {
+      "breadcrumb": "Opening Anchor",
+      "kicker": "Light recall, zero cramming",
+      "title": "Opening & Structure Anchor",
+      "lead": "Build confidence and familiarity without triggering anxiety.",
+      "sections": [
+        {
+          "title": "Goal",
+          "items": [
+            "Feel at home in your openings without fragile, computer-deep lines.",
+            "Arrive at the board with plans, not a memorization script."
+          ]
+        },
+        {
+          "title": "Method",
+          "items": [
+            "Review typical pawn structures, model games, and core middlegame plans.",
+            "Ask: what are the 2–3 key pawn breaks in my expected structures?",
+            "Ask: which squares and pieces define harmony in my opening?",
+            "Stop while it still feels easy. Do not turn recall into cramming."
+          ]
+        }
+      ],
+      "note": "Chinese positional discipline: overall harmony, piece coordination, and strategic clarity over isolated move-hunting.",
+      "ctaLabel": "Start T-60 routine",
+      "ctaHref": "/prepare"
+    },
+    "tilt": {
+      "breadcrumb": "Tilt Reset",
+      "kicker": "In-game & between rounds",
+      "title": "Tilt & Blunder Reset",
+      "lead": "A structured reset after a mistake or a painful loss. Accept the position as a fresh puzzle.",
+      "sections": [
+        {
+          "title": "Stop — Breathe — Accept",
+          "items": [
+            "Pause for one slow exhale after a mistake or a painful loss.",
+            "Accept the current position as a fresh puzzle rather than trying to “win back” lost rating or advantage recklessly.",
+            "Do not start a forcing, speculative attack just to punish yourself or the opponent."
+          ]
+        },
+        {
+          "title": "Emotional neutrality",
+          "items": [
+            "Separate self-worth from individual game results.",
+            "Name the emotion silently: tilted, anxious, tired, flat.",
+            "Return to the board: checks, captures, threats. One move at a time."
+          ]
+        },
+        {
+          "title": "Self-compassion cue (Ahimsa)",
+          "items": [
+            "Commit to not berating yourself if you make an inaccuracy during the game.",
+            "Treat mistakes as objective board problems to solve, not personal failures."
+          ]
+        },
+        {
+          "title": "Result letting go",
+          "items": [
+            "Inspired by Aparigraha (non-attachment) and Karma Yoga (focus on quality of action over outcome).",
+            "Consciously release attachment to rating changes, tournament standings, or previous rounds."
+          ]
+        }
+      ],
+      "note": "You are not your last move. The next position is a new problem.",
+      "ctaLabel": "Open between-round reset",
+      "ctaHref": "/reset"
+    },
+    "postRound": {
+      "breadcrumb": "Post-Round",
+      "kicker": "Cooldown routine · 10–15 min",
+      "title": "Post-Round Decompression",
+      "lead": "A 10–15 minute cooldown after the game ends — before engine checks, especially on multi-round days.",
+      "sections": [
+        {
+          "title": "1. Step away (5 min)",
+          "items": [
+            "Step outside or walk away from the playing hall.",
+            "No chess talk, no engine, no immediate post-mortem."
+          ]
+        },
+        {
+          "title": "2. Hydrate and refuel (2 min)",
+          "items": [
+            "Drink water. Eat a light snack.",
+            "Check posture and take a few slow breaths."
+          ]
+        },
+        {
+          "title": "3. Objective notes (3–5 min)",
+          "items": [
+            "Jot down 2–3 brief objective impressions: time management, emotional moments, critical positions.",
+            "Write one thing you leave behind from this round.",
+            "Only after this, and only if calm, open the engine."
+          ]
+        },
+        {
+          "title": "4. Decide the next step",
+          "items": [
+            "Rest, eat, walk again before the next round.",
+            "If it is a multi-round day, protect energy over extra analysis."
+          ]
+        }
+      ],
+      "note": "Journal first, engine later. Analysis while emotions are hot reinforces tilt.",
+      "ctaLabel": "Open journal",
+      "ctaHref": "/journal"
+    }
+  },
+  "traditions": {
+    "selectLabel": "Choose a tradition",
+    "philosophyLabel": "Philosophy",
+    "practiceLabel": "Practice",
+    "applicationLabel": "Practical application",
+    "items": [
+      {
+        "id": "indian",
+        "name": "Indian",
+        "philosophy": "Yoga asanas, pranayama (breath regulation), mindfulness meditation, and non-attachment to outcomes.",
+        "practice": "Gentle spinal and hip mobility, slow nasal breathing, present-moment attention.",
+        "application": "Mind & Breath Module: 3–5 minutes of breath and attention training to lower pre-game cortisol and emotional tilt."
+      },
+      {
+        "id": "soviet",
+        "name": "Soviet / Russian",
+        "philosophy": "Structured daily regimes, outdoor walks and sports, strict opening hygiene, and disciplined post-game analysis.",
+        "practice": "Regime, physical conditioning, sleep protection, objective error categorization.",
+        "application": "Tournament Regime Checklist: enforce sleep, outdoor movement, an early cut-off for heavy opening cramming, and objective review."
+      },
+      {
+        "id": "chinese",
+        "name": "Chinese",
+        "philosophy": "Structural balance, piece coordination, patience in quiet positions, and collective analytical discipline.",
+        "practice": "Identify pawn imbalances, weak squares, and long-term plans rather than forcing tactics.",
+        "application": "Structure & Balance Warm-Up: ask about key pawn breaks and squares that define harmony in your opening."
+      },
+      {
+        "id": "international",
+        "name": "International / Modern GM",
+        "philosophy": "3D board visualization, sensory and screen boundaries, and rapid emotional reset protocols.",
+        "practice": "Digital sunset, physical board transition, structured reset after blunders.",
+        "application": "Digital Sunset & Board Transition: put away screens before the round, shift to a physical board for OTB, and apply a structured reset after mistakes."
+      }
+    ]
   }
 }

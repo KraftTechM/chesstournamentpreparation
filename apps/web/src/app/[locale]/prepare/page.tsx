@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import PrepareSubnav from "@/components/PrepareSubnav";
 import { useRoutine } from "@/stores/routine";
 
 type Step = { id: string; label: string; detail: string; durationSec: number };
@@ -15,7 +16,10 @@ function fmt(sec: number) {
 
 export default function PreparePage() {
   const t = useTranslations("prepare");
-  const tr = useTranslations("routines.tMinus60");
+  const tCore = useTranslations("routines.tMinus60");
+  const tFull = useTranslations("routines.tMinus60Full");
+  const [routineId, setRoutineId] = useState<"core" | "full">("core");
+  const tr = routineId === "core" ? tCore : tFull;
   const steps = tr.raw("steps") as Step[];
 
   const {
@@ -29,6 +33,10 @@ export default function PreparePage() {
     reset,
     setRunning,
   } = useRoutine();
+
+  useEffect(() => {
+    reset();
+  }, [routineId, reset]);
 
   const step = steps[stepIndex];
   const notStarted = !running && remainingSec === 0 && stepIndex === 0 && !finished;
@@ -62,19 +70,42 @@ export default function PreparePage() {
         <Breadcrumbs
           items={[
             { label: t("breadcrumb"), href: "/prepare" },
-            { label: t("routineBreadcrumb") },
+            { label: tr("name") },
           ]}
         />
       </div>
 
-      <section className="mr-container pt-8">
-        <p className="mr-kicker text-[#0f5ea8]">{t("kicker")}</p>
-        <h1 className="mt-2 text-4xl font-bold tracking-tight text-[#111111]">
-          {t("title")}
-        </h1>
-        <p className="mt-3 max-w-2xl text-[17px] leading-relaxed text-[#4b5563]">
-          {t("summary")}
-        </p>
+      <section className="mr-container pt-6">
+        <PrepareSubnav />
+        <div className="flex flex-wrap items-end justify-between gap-6">
+          <div>
+            <p className="mr-kicker text-[#0f5ea8]">{t("kicker")}</p>
+            <h1 className="mt-2 text-4xl font-bold tracking-tight text-[#111111]">
+              {tr("name")}
+            </h1>
+            <p className="mt-3 max-w-2xl text-[17px] leading-relaxed text-[#4b5563]">
+              {t("summary")}
+            </p>
+          </div>
+
+          <div className="w-full max-w-xs">
+            <label
+              htmlFor="routine-select"
+              className="mr-kicker block text-[#4b5563]"
+            >
+              {t("routineLabel")}
+            </label>
+            <select
+              id="routine-select"
+              value={routineId}
+              onChange={(e) => setRoutineId(e.target.value as "core" | "full")}
+              className="mt-2 w-full border border-[#c8cdd3] bg-white px-3 py-2.5 text-[15px] text-[#111111] outline-none focus:border-[#0f5ea8]"
+            >
+              <option value="core">{t("routineCore")}</option>
+              <option value="full">{t("routineFull")}</option>
+            </select>
+          </div>
+        </div>
       </section>
 
       <section className="mr-container mt-10 grid gap-8 lg:grid-cols-[1fr_360px]">
@@ -102,7 +133,9 @@ export default function PreparePage() {
                       {i + 1}
                     </span>
                     <div>
-                      <h2 className="text-lg font-bold text-[#111111]">{s.label}</h2>
+                      <h2 className="text-lg font-bold text-[#111111]">
+                        {s.label}
+                      </h2>
                       <p className="mt-1 text-[15px] leading-relaxed text-[#4b5563]">
                         {s.detail}
                       </p>
@@ -121,7 +154,9 @@ export default function PreparePage() {
           <div className="border border-[#d7dce2] border-t-4 border-t-[#0f5ea8] bg-white p-6">
             {finished ? (
               <div>
-                <p className="mr-kicker text-[#0f5ea8]">{t("completeKicker")}</p>
+                <p className="mr-kicker text-[#0f5ea8]">
+                  {t("completeKicker")}
+                </p>
                 <h2 className="mt-2 text-3xl font-bold text-[#111111]">
                   {t("completeTitle")}
                 </h2>
@@ -158,7 +193,9 @@ export default function PreparePage() {
                 </div>
 
                 <div className="mt-5">
-                  <h2 className="text-xl font-bold text-[#111111]">{step?.label}</h2>
+                  <h2 className="text-xl font-bold text-[#111111]">
+                    {step?.label}
+                  </h2>
                   <p className="mt-1 text-[15px] leading-relaxed text-[#4b5563]">
                     {step?.detail}
                   </p>

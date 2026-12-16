@@ -1,6 +1,7 @@
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import TraditionsExplorer from "@/components/TraditionsExplorer";
 
 type Method = { tag: string; title: string; detail: string };
 type Wisdom = { quote: string; author: string; note: string };
@@ -8,6 +9,7 @@ type Myth = { myth: string; method: string };
 
 export default function MethodsPage() {
   const t = useTranslations("methods");
+  const locale = useLocale();
   const methods = t.raw("methods") as Method[];
   const wisdom = t.raw("wisdom") as Wisdom[];
   const myths = t.raw("myths") as Myth[];
@@ -42,7 +44,9 @@ export default function MethodsPage() {
               className="border border-[#d7dce2] border-t-4 border-t-[#0f5ea8] bg-white p-6"
             >
               <p className="mr-kicker text-[#4b5563]">{m.tag}</p>
-              <h3 className="mt-2 text-xl font-bold text-[#111111]">{m.title}</h3>
+              <h3 className="mt-2 text-xl font-bold text-[#111111]">
+                {m.title}
+              </h3>
               <p className="mt-3 text-[15px] leading-relaxed text-[#4b5563]">
                 {m.detail}
               </p>
@@ -61,6 +65,20 @@ export default function MethodsPage() {
           <p className="mt-3 max-w-4xl text-[15px] leading-relaxed text-[#374151]">
             {t("modernText")}
           </p>
+        </div>
+      </section>
+
+      {/* Cross-cultural traditions */}
+      <section className="mr-container mt-12">
+        <p className="mr-kicker text-[#c8102e]">{t("traditionsKicker")}</p>
+        <h2 className="mt-2 text-3xl font-bold text-[#111111]">
+          {t("traditionsTitle")}
+        </h2>
+        <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-[#374151]">
+          {t("traditionsLead")}
+        </p>
+        <div className="mt-6">
+          <TraditionsExplorer />
         </div>
       </section>
 
@@ -94,7 +112,9 @@ export default function MethodsPage() {
       {/* Myths vs methods */}
       <section className="mr-container mt-12">
         <p className="mr-kicker text-[#0f5ea8]">{t("mythsKicker")}</p>
-        <h2 className="mt-2 text-3xl font-bold text-[#111111]">{t("mythsTitle")}</h2>
+        <h2 className="mt-2 text-3xl font-bold text-[#111111]">
+          {t("mythsTitle")}
+        </h2>
 
         <div className="mt-6 grid gap-6 md:grid-cols-3">
           {myths.map((item) => (
@@ -102,7 +122,9 @@ export default function MethodsPage() {
               key={item.myth}
               className="border border-[#d7dce2] border-t-4 border-t-[#c8102e] bg-white p-6"
             >
-              <p className="mr-kicker text-[#c8102e]">Myth / Міф</p>
+              <p className="mr-kicker text-[#c8102e]">
+                {locale === "uk" ? "Міф" : "Myth"}
+              </p>
               <p className="mt-2 text-[15px] font-semibold leading-relaxed text-[#111111]">
                 {item.myth}
               </p>

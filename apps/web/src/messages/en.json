@@ -1,0 +1,341 @@
+{
+  "meta": {
+    "title": "MatchReady — Tournament-day companion for chess players",
+    "description": "Prepare before the round, reset between rounds, recover after games, and relax without analysis pressure."
+  },
+  "nav": {
+    "brand": "MatchReady.org",
+    "library": "Routine Library",
+    "coach": "Coach Mode",
+    "academies": "For Academies",
+    "about": "About",
+    "help": "Help",
+    "cta": "Start Check-in",
+    "login": "Log in",
+    "search": "SEARCH",
+    "prepare": "Prepare",
+    "reset": "Reset",
+    "relax": "Relax",
+    "journal": "Journal",
+    "methods": "Methods",
+    "coaching": "Coaching"
+  },
+  "breadcrumbs": {
+    "home": "Home"
+  },
+  "home": {
+    "breadcrumb": "Tournament Day",
+    "kicker": "Cover story",
+    "title": "Prepare before. Reset between. Recover after.",
+    "lead": "MatchReady is the tournament-day companion for chess players. It treats you as an athlete: physical readiness, mental routines, between-round recovery, and a way to relax after chess without analysis pressure.",
+    "modes": [
+      {
+        "id": "prepare",
+        "href": "/prepare",
+        "kicker": "Before the round",
+        "title": "Prepare",
+        "detail": "T-60 and T-10 routines. Arrive calm and sharp, not fried.",
+        "cta": "Open pre-round routine"
+      },
+      {
+        "id": "reset",
+        "href": "/reset",
+        "kicker": "Between rounds",
+        "title": "Reset",
+        "detail": "Walk, breathe, hydrate, journal. Leave the last game behind before the next one.",
+        "cta": "Open between-round reset"
+      },
+      {
+        "id": "relax",
+        "href": "/relax",
+        "kicker": "After chess",
+        "title": "Relax",
+        "detail": "Slow replay with no eval bar, no rating pressure, no notifications.",
+        "cta": "Open quiet board"
+      }
+    ],
+    "featured": {
+      "kicker": "Featured routine",
+      "title": "T-60 minutes",
+      "detail": "Light movement, hydration, one short tactical warm-up. No puzzle binge. The goal is to arrive at the board calm and switched on.",
+      "cta": "Start T-60 routine",
+      "steps": [
+        "Stand up, walk — 3 minutes away from screens",
+        "Hydrate and small snack",
+        "Shoulder and neck mobility",
+        "Breathing 4-6, six cycles",
+        "Light tactical warm-up, 3–5 easy puzzles",
+        "Visualise first moves, calm and confident"
+      ]
+    },
+    "wisdom": {
+      "kicker": "Grandmaster wisdom",
+      "title": "What champions do before the round",
+      "cta": "All methods and wisdom",
+      "cards": [
+        {
+          "quote": "I don’t believe in psychology. I believe in good moves.",
+          "author": "Bobby Fischer"
+        },
+        {
+          "quote": "You may learn much more from a game you lose than from a game you win.",
+          "author": "José Raúl Capablanca"
+        },
+        {
+          "quote": "When you see a good move, look for a better one.",
+          "author": "Emanuel Lasker"
+        }
+      ]
+    }
+  },
+  "prepare": {
+    "breadcrumb": "Prepare",
+    "routineBreadcrumb": "T-60 minutes",
+    "kicker": "Pre-round routine",
+    "title": "T-60 minutes",
+    "summary": "Light movement, hydration, one short tactical warm-up. No puzzle binge.",
+    "step": "Step {current} / {total}",
+    "start": "Start routine",
+    "pause": "Pause",
+    "resume": "Resume",
+    "restart": "Restart",
+    "completeKicker": "Routine complete",
+    "completeTitle": "Ready to play.",
+    "completeText": "Close the laptop, take one last slow breath, and head to the board.",
+    "again": "Run again"
+  },
+  "routines": {
+    "tMinus60": {
+      "name": "T-60 minutes",
+      "steps": [
+        {
+          "id": "1",
+          "label": "Stand up, walk",
+          "detail": "Leave the screen. Walk briskly for 3 minutes.",
+          "durationSec": 180
+        },
+        {
+          "id": "2",
+          "label": "Hydrate",
+          "detail": "Drink water. Small snack if you are hungry.",
+          "durationSec": 60
+        },
+        {
+          "id": "3",
+          "label": "Shoulder + neck mobility",
+          "detail": "Slow circles, ear-to-shoulder, open chest.",
+          "durationSec": 120
+        },
+        {
+          "id": "4",
+          "label": "Breathing 4-6",
+          "detail": "Inhale 4, exhale 6. Six cycles.",
+          "durationSec": 120
+        },
+        {
+          "id": "5",
+          "label": "Light tactical warm-up",
+          "detail": "3–5 easy puzzles. Success rate matters, volume does not.",
+          "durationSec": 240
+        },
+        {
+          "id": "6",
+          "label": "Visualise first moves",
+          "detail": "Picture your opening. Calm, confident, no analysis.",
+          "durationSec": 180
+        }
+      ]
+    }
+  },
+  "reset": {
+    "breadcrumb": "Reset",
+    "kicker": "Between rounds",
+    "title": "Reset between rounds",
+    "lead": "Recovery works on three layers: physiological, cognitive, and emotional. Ignoring any one of them leaves you carrying the last game into the next one.",
+    "phases": [
+      {
+        "time": "0–15 min",
+        "title": "Step away and flush",
+        "items": [
+          "Stand up and leave the playing hall.",
+          "Walk briskly for 5–10 minutes. No chess.",
+          "Drink water. Eat a small snack if needed.",
+          "Do not open the engine or analyse the game yet."
+        ]
+      },
+      {
+        "time": "15–60 min",
+        "title": "Guided decompression",
+        "items": [
+          "Write three lines: what happened, what I feel, one lesson.",
+          "Name one thing you leave behind from this round.",
+          "Breathing: inhale 4, exhale 6 for 2 minutes.",
+          "Screens off if possible. Rest your eyes."
+        ]
+      },
+      {
+        "time": "60+ min",
+        "title": "Optional light prep",
+        "items": [
+          "If calm: glance at three likely lines, not a repertoire dump.",
+          "Set one simple intention for the next round.",
+          "Eat, hydrate, walk again before the round."
+        ]
+      }
+    ],
+    "tiltKicker": "Tilt protocol",
+    "tiltText": "If you lost or blundered: treat the next 30 minutes as recovery, not analysis. Do not solve puzzles now. You are still carrying the previous game.",
+    "cta": "Open post-game journal"
+  },
+  "relax": {
+    "breadcrumb": "Relax",
+    "kicker": "After chess",
+    "title": "Quiet Board",
+    "lead": "No eval bar. No clock. No rating. Dim the room, load a PGN, and let the game breathe.",
+    "importKicker": "PGN import",
+    "importTitle": "Load a game",
+    "chooseFile": "Choose a .pgn file",
+    "loaded": "Loaded: {name}",
+    "noFile": "No file selected",
+    "useSample": "Use sample",
+    "orPaste": "Or paste PGN",
+    "ready": "Ready: {count} characters. Board replay will use this game.",
+    "windKicker": "Wind-down",
+    "windTitle": "Slow replay",
+    "windText": "The dim-board slow replay player is the next build step. For now, set your wind-down timer and load a PGN on the left.",
+    "sleepLabel": "Sleep timer",
+    "off": "Off",
+    "minutes": "{n} min",
+    "timerOff": "Timer off.",
+    "timerSet": "Timer set for {n} minutes. No notifications during relax mode."
+  },
+  "journal": {
+    "breadcrumb": "Journal",
+    "kicker": "Post-game decompression",
+    "title": "Journal",
+    "lead": "Do this before analysis. Three lines are enough. The goal is to leave the game behind, not to relive every move.",
+    "feel": "How do I feel?",
+    "emotions": {
+      "calm": "Calm",
+      "tilted": "Tilted",
+      "tired": "Tired",
+      "sharp": "Sharp",
+      "flat": "Flat",
+      "anxious": "Anxious",
+      "confident": "Confident"
+    },
+    "proud": "One thing I am proud of",
+    "different": "One thing I will do differently",
+    "leave": "What I leave behind",
+    "save": "Save entry",
+    "saved": "Saved locally. Cloud sync comes later.",
+    "ruleKicker": "Rule",
+    "ruleTitle": "Journal first, engine later.",
+    "ruleText": "Analysis while emotions are hot reinforces tilt. Write the three lines, close the laptop, and review the game only after you have slept or walked."
+  },
+  "coaching": {
+    "breadcrumb": "Coaching",
+    "kicker": "For coaches and academies",
+    "title": "Coach Mode",
+    "lead": "Assign routines before tournaments, see who is ready and who is fatigued, and track between-round recovery compliance across your team.",
+    "nextKicker": "Coming next",
+    "nextTitle": "Team dashboard",
+    "nextText": "Player readiness check-ins, tournament calendar, routine assignments, and recovery analytics — designed for academies and national federations.",
+    "cta": "Try the player flow"
+  },
+  "methods": {
+    "breadcrumb": "Methods",
+    "kicker": "Routine library",
+    "title": "Methods that work, wisdom that lasts",
+    "lead": "A curated set of preparation and recovery methods used by elite athletes and modern chess teams — plus what grandmasters have said about preparing for battle.",
+    "methodsKicker": "World-class methods",
+    "methodsTitle": "What elite preparation looks like",
+    "methods": [
+      {
+        "tag": "Before the tournament",
+        "title": "Taper",
+        "detail": "Reduce training load for 3–7 days before an event. Keep sessions short, sharp, and pleasant. Protect sleep. Arrive fresh, not tired from preparation."
+      },
+      {
+        "tag": "Training volume",
+        "title": "Bounded training",
+        "detail": "Three to five quality puzzles beat fifty rushed ones. Stop while you still feel sharp — fatigue without recovery is not training."
+      },
+      {
+        "tag": "Physical base",
+        "title": "Body before board",
+        "detail": "Chess is long cognitive labour. Walking, neck and shoulder mobility, posture resets, hydration, and 20-20-20 eye breaks keep the brain supplied."
+      },
+      {
+        "tag": "Between rounds",
+        "title": "The reset window",
+        "detail": "0–15 minutes: walk, water, snack, no engine. 15–60: journal and breathe. 60+: optional light line check. Separate the last game from the next."
+      },
+      {
+        "tag": "After a loss",
+        "title": "Tilt protocol",
+        "detail": "After a loss or blunder, the next 30 minutes are recovery, not analysis. Write three lines, name the emotion, leave it behind."
+      },
+      {
+        "tag": "Sleep",
+        "title": "Circadian protection",
+        "detail": "Consistent sleep window, dim light, no screens for 60 minutes before bed. Especially important in multi-round events and after evening games."
+      }
+    ],
+    "wisdomKicker": "Grandmaster wisdom",
+    "wisdomTitle": "How champions think about preparation",
+    "wisdom": [
+      {
+        "quote": "I don’t believe in psychology. I believe in good moves.",
+        "author": "Bobby Fischer",
+        "note": "Routines remove noise so good moves can happen. Keep them concrete."
+      },
+      {
+        "quote": "You may learn much more from a game you lose than from a game you win.",
+        "author": "José Raúl Capablanca",
+        "note": "Review the loss later, not while it is hot. Journal first."
+      },
+      {
+        "quote": "The mistakes are all there, waiting to be made.",
+        "author": "Savielly Tartakower",
+        "note": "Errors are part of the game. The reset is a skill, not a punishment."
+      },
+      {
+        "quote": "When you see a good move, look for a better one.",
+        "author": "Emanuel Lasker",
+        "note": "A three-second pre-move checklist is cheap insurance in time trouble."
+      },
+      {
+        "quote": "The ability to work hard and to concentrate is the key to success in any field.",
+        "author": "Garry Kasparov (attributed)",
+        "note": "Hard work only pays off when concentration is protected by rest."
+      },
+      {
+        "quote": "Some people think that if they work hard they will be able to achieve anything. That’s not true. But if you don’t work hard, you won’t achieve anything.",
+        "author": "Magnus Carlsen (attributed)",
+        "note": "Preparation matters, but it must be sustainable."
+      }
+    ],
+    "modernKicker": "Modern practice",
+    "modernTitle": "From Botvinnik’s school to Gukesh’s 2024 camp",
+    "modernText": "Modern world champions treat physical and mental preparation as part of chess training. Public interviews around the 2024 World Championship described running, mild workouts, and work with a sports psychologist as part of the camp. Botvinnik’s training school similarly insisted on strict regime and physical conditioning.",
+    "mythsKicker": "Myths vs methods",
+    "mythsTitle": "Three habits to unlearn",
+    "myths": [
+      {
+        "myth": "More puzzles before the round makes me sharper.",
+        "method": "3–5 easy puzzles, then stop."
+      },
+      {
+        "myth": "Analyse the loss immediately, while it is fresh.",
+        "method": "Journal first, engine later."
+      },
+      {
+        "myth": "Preparation means more theory.",
+        "method": "Three clear lines and a fresh body."
+      }
+    ],
+    "footnote": "Quotes are widely cited in chess literature and public interviews; methods are summarized from public interviews and sports-science practice.",
+    "cta": "Start T-60 routine"
+  }
+}

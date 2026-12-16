@@ -3,23 +3,21 @@
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import QuietReplay from "@/components/QuietReplay";
 
-const samplePgn = `[Event "Sample slow replay"]
-[Site "MatchReady"]
-[Date "2025.12.16"]
-[White "Quiet White"]
-[Black "Quiet Black"]
-[Result "*"]
+const samplePgn = `[Event "Paris Opera"]
+[Site "Paris FRA"]
+[Date "1858.??.??"]
+[White "Paul Morphy"]
+[Black "Duke Karl / Count Isouard"]
+[Result "1-0"]
 
-1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 *`;
-
-const timers = ["off", "10", "20", "30", "45"] as const;
+1. e4 e5 2. Nf3 d6 3. d4 Bg4 4. dxe5 Bxf3 5. Qxf3 dxe5 6. Bc4 Nf6 7. Qb3 Qe7 8. Nc3 c6 9. Bg5 b5 10. Nxb5 cxb5 11. Bxb5+ Nbd7 12. O-O-O Rd8 13. Rxd7 Rxd7 14. Rd1 Qe6 15. Bxd7+ Nxd7 16. Qb8+ Nxb8 17. Rd8# 1-0`;
 
 export default function RelaxPage() {
   const t = useTranslations("relax");
   const [fileName, setFileName] = useState<string | null>(null);
   const [pgn, setPgn] = useState("");
-  const [timer, setTimer] = useState<(typeof timers)[number]>("20");
 
   async function onFile(e: React.ChangeEvent<HTMLInputElement>) {
     const file = e.target.files?.[0];
@@ -44,7 +42,7 @@ export default function RelaxPage() {
         </p>
       </section>
 
-      <section className="mr-container mt-10 grid gap-6 lg:grid-cols-2">
+      <section className="mr-container mt-10 grid gap-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
         <div className="border border-[#d7dce2] border-t-4 border-t-[#0f5ea8] bg-white p-6">
           <p className="mr-kicker text-[#4b5563]">{t("importKicker")}</p>
           <h2 className="mt-2 text-2xl font-bold text-[#111111]">
@@ -62,11 +60,13 @@ export default function RelaxPage() {
           </label>
 
           <div className="mt-3 flex items-center justify-between text-sm text-[#4b5563]">
-            <span>{fileName ? t("loaded", { name: fileName }) : t("noFile")}</span>
+            <span>
+              {fileName ? t("loaded", { name: fileName }) : t("noFile")}
+            </span>
             <button
               onClick={() => {
                 setPgn(samplePgn);
-                setFileName("sample-quiet-replay.pgn");
+                setFileName("morphy-opera-game.pgn");
               }}
               className="font-semibold text-[#0f5ea8] hover:underline"
             >
@@ -92,38 +92,7 @@ export default function RelaxPage() {
           ) : null}
         </div>
 
-        <div className="border border-[#d7dce2] bg-[#f7fafc] p-6">
-          <p className="mr-kicker text-[#4b5563]">{t("windKicker")}</p>
-          <h2 className="mt-2 text-2xl font-bold text-[#111111]">
-            {t("windTitle")}
-          </h2>
-          <p className="mt-3 text-[15px] leading-relaxed text-[#4b5563]">
-            {t("windText")}
-          </p>
-
-          <p className="mt-6 text-sm font-semibold text-[#111111]">
-            {t("sleepLabel")}
-          </p>
-          <div className="mt-2 flex flex-wrap gap-2">
-            {timers.map((value) => (
-              <button
-                key={value}
-                onClick={() => setTimer(value)}
-                className={`border px-4 py-2 text-sm font-semibold transition ${
-                  timer === value
-                    ? "border-[#c8102e] bg-[#c8102e] text-white"
-                    : "border-[#c8cdd3] bg-white text-[#111111] hover:border-[#0f5ea8]"
-                }`}
-              >
-                {value === "off" ? t("off") : t("minutes", { n: Number(value) })}
-              </button>
-            ))}
-          </div>
-
-          <div className="mt-6 border border-[#d7dce2] bg-white p-4 text-sm text-[#4b5563]">
-            {timer === "off" ? t("timerOff") : t("timerSet", { n: timer })}
-          </div>
-        </div>
+        <QuietReplay pgn={pgn} />
       </section>
     </main>
   );
